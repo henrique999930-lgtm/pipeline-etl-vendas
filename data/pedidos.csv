@@ -1,0 +1,6 @@
+id_pedido,id_cliente,data_pedido,status
+101,1,2025-08-01,entregue
+102,2,2025-08-01,processando
+103,1,2025-08-02,enviado
+104,3,2025-08-03,entregue
+105,2,2025-08-04,entregue

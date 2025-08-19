@@ -1,0 +1,10 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Arquivos de ambiente com senhas
+.env
+
+# Pastas de cache do Python
+__pycache__/
+*.pyc
